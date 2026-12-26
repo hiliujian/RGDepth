@@ -1,0 +1,30 @@
+{
+  "NUS": {
+    "source": "https://www.nuscenes.org/nuscenes",
+    "directories": [
+      "trainval/v1.0-trainval",
+      "trainval/maps",
+      "trainval/samples/CAM_FRONT",
+      "trainval/samples/LIDAR_TOP",
+      "trainval/sweeps/CAM_FRONT"
+    ]
+  },
+  "TRANSLATED": {
+    "source": "https://github.com/md4all/md4all#datasets",
+    "directories": [
+      "trainval/translated/night/samples/CAM_FRONT",
+      "trainval/translated/night/sweeps/CAM_FRONT",
+      "trainval/translated/rain/samples/CAM_FRONT",
+      "trainval/translated/rain/sweeps/CAM_FRONT"
+    ]
+  },
+  "RELEASE": {
+    "source": "https://drive.google.com/drive/folders/1Z95Q8m5z4g_9JdYxrOw-VPg2umGWgv1J",
+    "files": [
+      "daytime_encoder.pth", "daytime_depth.pth",
+      "daytime_pose_encoder.pth", "daytime_pose.pth",
+      "teacher_encoder.pth", "teacher_depth.pth",
+      "teacher_pose_encoder.pth", "teacher_pose.pth"
+    ]
+  }
+}
